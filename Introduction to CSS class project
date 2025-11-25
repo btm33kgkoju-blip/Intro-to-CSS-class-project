@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body style="background-color: Cyan">
+    <h2 style="color:Green;">Hetauda</h2>
+     <p>Hetauda is the capital of Bagmati Pradesh.</p>
+  </body>
+</html>
